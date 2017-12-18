@@ -22,4 +22,4 @@
 * [startFragmentForResult方法](https://github.com/JustKiddingBaby/FragmentRigger/wiki/startFragmentForResult方法)
 * [如何在library module中使用]
 ### 信息
-* [版本日志]
+* [版本日志](https://github.com/JustKiddingBaby/FragmentRigger/wiki/版本日志)
