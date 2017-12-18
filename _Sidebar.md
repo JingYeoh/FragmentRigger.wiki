@@ -4,7 +4,7 @@
 * [Using start](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Using-start)
 * [Show fragment]
 * [Lazy loading](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Lazy-loading)
-* [Transition animations]
+* [Transition animations](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Transition-animations)
 * [Intercept onBackPressed]
 * [startFragmentForResult]
 * [How to use in library module]
