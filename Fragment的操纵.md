@@ -109,3 +109,13 @@ Rigger.getRigger(this).close();
 **因为Fragment作为宿主视图的一部分，所以当栈内元素只有一个的时候，我们需要控制是否对宿主进行关闭操作，所以此处需要用到`@Puppet`注解中的一个属性，`bondContainerView`** 
 * **bondContainerView = true** :`onBackPressed`被触发的时候，当栈内元素为空或者只剩一个，宿主会跟着出栈或者`finish`，此时最后一个栈顶元素不执行转场动画。
 * **bondContainerView = false**：`onBackPressed`被触发的时候，只有在栈内元素为空，宿主自己才会出栈或者`finish`，所有的栈内元素都会执行转场动画。
+
+<img src="https://github.com/JustKiddingBaby/FragmentRigger/blob/master/images/tree.png" align="right" width = "300px"/>
+
+**5、打印栈内元素**
+>本框架提供了栈内成员的实时打印，并使用了树状图来使打印的栈成员更加醒目。  
+*打印的每条记录都为该Fragment的tag。*
+
+```java
+Rigger.getRigger(this).printStack();
+```
