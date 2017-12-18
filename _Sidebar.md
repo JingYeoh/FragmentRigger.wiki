@@ -7,6 +7,7 @@
 * [Transition animations]()
 * [Intercept onBackPressed]()
 * [startFragmentForResult]()
+* [How to use in library module]()
 ### Information
 * [Change Log]()
 
@@ -19,5 +20,6 @@
 * [转场动画]()
 * [onBackPressed拦截]()
 * [startFragmentForResult]()
+* 如何在library module中使用
 ### 信息
 * [版本日志]()
