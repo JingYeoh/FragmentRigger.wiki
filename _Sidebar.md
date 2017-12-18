@@ -1,7 +1,7 @@
 ## English Wiki
 ### Getting Started
 * [Installation](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
-* [Using]()
+* [Using start]()
 * [Show fragment]()
 * [Lazy loading]()
 * [Transition animations]()
@@ -12,8 +12,8 @@
 
 ## 中文版Wiki
 ### 开始
-* [安装]()
-* [使用必看]()
+* [安装](https://github.com/JustKiddingBaby/FragmentRigger/wiki/%E9%A6%96%E9%A1%B5)
+* [开始使用]()
 * [Fragment的显示]()
 * [懒加载]()
 * [转场动画]()
