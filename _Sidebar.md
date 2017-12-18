@@ -1,6 +1,6 @@
 ## English Wiki
 ### Getting Started
-* [Install](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
+* [Installation](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
 * [Using]()
 * [Show fragment]()
 * [Lazy loading]()
