@@ -19,7 +19,7 @@
 * [懒加载](https://github.com/JustKiddingBaby/FragmentRigger/wiki/懒加载)
 * [转场动画](https://github.com/JustKiddingBaby/FragmentRigger/wiki/转场动画)
 * [onBackPressed拦截](https://github.com/JustKiddingBaby/FragmentRigger/wiki/onBackPressed拦截)
-* [startFragmentForResult]
+* [startFragmentForResult方法]
 * [如何在library module中使用]
 ### 信息
 * [版本日志]
