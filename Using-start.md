@@ -9,7 +9,7 @@
 public class ExampleFragment extends Fragment
 ```
 ```java
-@Puppet(containerViewId = R.id.atyContent)//containerViewId is the fragment to be placed in.
+@Puppet(containerViewId = R.id.atyContent)
 public class ExampleActivity extends AppCompatActivity
 ```
 **You can use this library on the class that is added [@Puppet](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/library/src/main/java/com/jkb/fragment/rigger/annotation/Puppet.java) annotation**
