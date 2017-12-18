@@ -12,8 +12,8 @@
 
 ## 中文版Wiki
 ### 开始
-* [安装](https://github.com/JustKiddingBaby/FragmentRigger/wiki/%E9%A6%96%E9%A1%B5)
-* [开始使用]()
+* [安装](https://github.com/JustKiddingBaby/FragmentRigger/wiki/首页)
+* [开始使用](https://github.com/JustKiddingBaby/FragmentRigger/wiki/开始使用)
 * [Fragment的显示]()
 * [懒加载]()
 * [转场动画]()
