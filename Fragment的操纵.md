@@ -1,6 +1,7 @@
 >系统为使用`Fragment`提供了一系列的方法，如:`add`/`show`/`replace`/`remove`等，但是事物在提交的时候，我们会遇到一系列问题，并且针对不同的场景，遇到的问题也不同，本框架的存在就是为了让`Fragment`的使用更加简单～
 
 *下面介绍本框架封装原生的一系列方法*
+<img src="https://github.com/JustKiddingBaby/FragmentRigger/blob/master/images/replace.gif" align="left" width = "200px"/>
 ### 1、replace方法的使用（[ReplaceFragment.java](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/app/src/main/java/com/yj/app/test/replace/ReplaceFragment.java)）
 >`replace`方法实际上是`add`和`show`方法的合并，可以保证在使用的时候，一个`container`中只存在一个`Fragment`。在使用该方法的时候原生也很少会遇到问题，这是`Fragment`在使用过程中的最简单的一个方法。
 
@@ -10,6 +11,8 @@ Rigger.getRigger(this).replaceFragment(fragment, R.id.fr_content);
 在Rigger中需要传入的对象为添加了[@Puppet](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/library/src/main/java/com/jkb/fragment/rigger/annotation/Puppet.java)的`Activity/Fragment`类。  
 `replaceFragment(@NonNull Fragment fragment, @IdRes int containerViewId)`方法中有两个参数，第一个参数是需要替换的fragment，第二个参数是待添加的fragment需要显示位置的视图id。  
 *使用该方法后，在`containerView`中已存在的所有`fragment`都会被`remove`，然后需要添加的`fragment`进行`add`和`show`的操作*
+
+<img src="https://github.com/JustKiddingBaby/FragmentRigger/blob/master/images/show.gif" align="right" width = "200px"/>
 
 ### 2、show方法的使用（[ShowFragment.java](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/app/src/main/java/com/yj/app/test/replace/ShowFragment.java)）
 >`show`方法在本框架中有多种操作形式，可以对`Fragment`进行统一`add`，可以直接操纵`Fragment`的`tag`来操纵具体的`fragment`。
@@ -44,6 +47,7 @@ Rigger.getRigger(this).hideFragment(fragment);
 ```java
 Rigger.getRigger(this).hideFragment(tag);
 ```
+<img src="https://github.com/JustKiddingBaby/FragmentRigger/blob/master/images/start.gif" align="right" width = "200px"/>
 
 ### 4、fragment栈管理，多级嵌套（[StartFragment.java](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/app/src/main/java/com/yj/app/test/replace/StartFragment.java)）
 >这是我们在使用过程中最容易遇到问题的一个场景，我们常常需要对`Fragment`进行多级嵌套，有时候还需要对其进行栈式管理，但是原生提供的方法在使用过程中会遇到很多问题，本框架对这个场景中可能遇到的一系列问题进行了处理并简化了使用的Api。
