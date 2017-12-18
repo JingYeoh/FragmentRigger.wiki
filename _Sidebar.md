@@ -2,14 +2,14 @@
 ### Getting Started
 * [Installation](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
 * [Using start](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Using-start)
-* [Manage fragments]
+* [Fragment usage]
 * [Lazy loading](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Lazy-loading)
 * [Transition animations](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Transition-animations)
 * [Intercept onBackPressed](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Intercept-onBackPressed)
 * [startFragmentForResult](https://github.com/JustKiddingBaby/FragmentRigger/wiki/startFragmentForResult)
 * [How to use in library module](https://github.com/JustKiddingBaby/FragmentRigger/wiki/How-to-use-in-library-module)
 ### Information
-* [Change Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
+* [Release Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
 
 ## 中文版Wiki
 ### 开始
