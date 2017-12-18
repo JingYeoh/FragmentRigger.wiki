@@ -1,10 +1,12 @@
 >系统为使用`Fragment`提供了一系列的方法，如:`add`/`show`/`replace`/`remove`等，但是事物在提交的时候，我们会遇到一系列问题，并且针对不同的场景，遇到的问题也不同，本框架的存在就是为了让`Fragment`的使用更加简单～
 
-*下面介绍本框架封装原生的一系列方法*
 <img src="https://github.com/JustKiddingBaby/FragmentRigger/blob/master/images/replace.gif" align="left" width = "200px"/>
-### 1、replace方法的使用（[ReplaceFragment.java](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/app/src/main/java/com/yj/app/test/replace/ReplaceFragment.java)）
->`replace`方法实际上是`add`和`show`方法的合并，可以保证在使用的时候，一个`container`中只存在一个`Fragment`。在使用该方法的时候原生也很少会遇到问题，这是`Fragment`在使用过程中的最简单的一个方法。
 
+### 1、replace方法的使用（[ReplaceFragment.java](https://github.com/JustKiddingBaby/FragmentRigger/blob/master/app/src/main/java/com/yj/app/test/replace/ReplaceFragment.java)）
+>`replace`方法实际上是`add`和`show`方法的合并，可以保证在使用的时候，一个`container`中只存在一个`Fragment`。  
+在使用该方法的时候原生也很少会遇到问题，这是`Fragment`在使用过程中的最简单的一个方法。
+
+**通过Rigger类操纵**
 ```java
 Rigger.getRigger(this).replaceFragment(fragment, R.id.fr_content);
 ```
