@@ -15,7 +15,7 @@
 * [安装](https://github.com/JustKiddingBaby/FragmentRigger/wiki/首页)
 * [开始使用](https://github.com/JustKiddingBaby/FragmentRigger/wiki/开始使用)
 * [Fragment的操纵](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Fragment的操纵)
-* [懒加载]()
+* [懒加载](https://github.com/JustKiddingBaby/FragmentRigger/wiki/懒加载)
 * [转场动画]()
 * [onBackPressed拦截]()
 * [startFragmentForResult]()
