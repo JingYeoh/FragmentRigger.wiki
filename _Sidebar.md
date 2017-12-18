@@ -9,7 +9,7 @@
 * [startFragmentForResult](https://github.com/JustKiddingBaby/FragmentRigger/wiki/startFragmentForResult)
 * [How to use in library module]
 ### Information
-* [Change Log]
+* [Change Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
 
 ## 中文版Wiki
 ### 开始
