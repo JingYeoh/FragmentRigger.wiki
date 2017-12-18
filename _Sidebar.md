@@ -3,7 +3,7 @@
 * [Installation](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
 * [Using start](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Using-start)
 * [Show fragment]
-* [Lazy loading]
+* [Lazy loading](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Lazy-loading)
 * [Transition animations]
 * [Intercept onBackPressed]
 * [startFragmentForResult]
