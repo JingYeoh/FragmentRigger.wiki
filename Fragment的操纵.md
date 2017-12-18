@@ -6,7 +6,6 @@
 >`replace`方法实际上是`add`和`show`方法的合并，可以保证在使用的时候，一个`container`中只存在一个`Fragment`。  
 在使用该方法的时候原生也很少会遇到问题，这是`Fragment`在使用过程中的最简单的一个方法。
 
-**通过Rigger类操纵**
 ```java
 Rigger.getRigger(this).replaceFragment(fragment, R.id.fr_content);
 ```
