@@ -2,7 +2,7 @@
 ### Getting Started
 * [Installation](https://github.com/JustKiddingBaby/FragmentRigger/wiki)
 * [Using start](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Using-start)
-* [Fragment usage]
+* [Fragment usage](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Fragment-usage)
 * [Lazy loading](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Lazy-loading)
 * [Transition animations](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Transition-animations)
 * [Intercept onBackPressed](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Intercept-onBackPressed)
