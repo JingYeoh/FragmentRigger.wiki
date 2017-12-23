@@ -15,7 +15,7 @@ Using `FragmentRigger` guide.
 buildscript {
     dependencies {
         ...
-        classpath 'com.hujiang.aspectjx:gradle-android-plugin-aspectjx:1.0.10'
+        classpath 'com.hujiang.aspectjx:gradle-android-plugin-aspectjx:1.1.0'
     }
 }
 allprojects {
@@ -34,7 +34,7 @@ android{
 ```
 #### Add to `build.gradle` in library module
 ```gradle
-compile 'com.justkiddingbaby:fragment-rigger:1.1.0'
+compile 'com.justkiddingbaby:fragment-rigger:1.0.0'
 ```
 **Don't forget close the `Instant Run`**
 
