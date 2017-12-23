@@ -34,6 +34,7 @@ android{
 ```
 #### Add to `build.gradle` in library module
 ```gradle
-compile 'com.justkiddingbaby:fragment-rigger:1.0.0'
+compile 'com.justkiddingbaby:fragment-rigger:1.1.0'
 ```
+**Don't forget close the `Instant Run`**
 
