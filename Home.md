@@ -6,7 +6,7 @@ Using `FragmentRigger` guide.
 ## Support
 * **FragmentRigger** only supports `android.support.v4.app.Fragment` and `android.support.v4.app.FragmentActivity`.This library is not supported as your `Fragment/Activity` is not extend those classes.
 * **FragmentRigger** support `SDK12+`.
-* **FragmentRigger** support `Java` language for now. `Kylin` will be supported in future.
+* **FragmentRigger** support `Java` language for now. `Kotlin` will be supported in future.
 
 ## Installation
 >This library is powered by `AspectJ`,you must config the `AspectJ` library if you wanna to use this library.
