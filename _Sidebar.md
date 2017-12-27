@@ -9,6 +9,7 @@
 * [startFragmentForResult](https://github.com/JustKiddingBaby/FragmentRigger/wiki/startFragmentForResult)
 * [How to use in library module](https://github.com/JustKiddingBaby/FragmentRigger/wiki/How-to-use-in-library-module)
 ### Information
+* [ProGuard](https://github.com/JustKiddingBaby/FragmentRigger/wiki/ProGuard)
 * [Release Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
 
 ## 中文版Wiki
@@ -22,4 +23,5 @@
 * [startFragmentForResult方法](https://github.com/JustKiddingBaby/FragmentRigger/wiki/startFragmentForResult方法)
 * [如何在library module中使用](https://github.com/JustKiddingBaby/FragmentRigger/wiki/如何在library-module中使用)
 ### 信息
+* [代码混淆](https://github.com/JustKiddingBaby/FragmentRigger/wiki/代码混淆)
 * [版本日志](https://github.com/JustKiddingBaby/FragmentRigger/wiki/版本日志)
