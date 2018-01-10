@@ -34,8 +34,11 @@ android{
 }
 ```
 #### Add to `build.gradle` in library module
+|library|latest version|
+|-------|--------------|
+|**FragmentRigger**|![](https://api.bintray.com/packages/jkb/maven/fragment-rigger/images/download.svg)|
 ```gradle
-compile 'com.justkiddingbaby:fragment-rigger:1.0.0'
+compile 'com.justkiddingbaby:fragment-rigger:lastest version'
 ```
-**Don't forget close the `Instant Run`**
+**Don't forget turn off `Instant Run`**
 
