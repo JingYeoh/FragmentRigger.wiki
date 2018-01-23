@@ -10,7 +10,7 @@ Fragment fragment = Fragment.newInstance();
 Rigger.getRigger(fragment).setFragmentTag("Custom tag");
 ```
 
-### 方式二：（支持版本：V1.1.1）
+### 方式二：（TODO版本：V1.1.1）
 >在需要自定义tag的`Fragment`中，添加如下方法：
 
 ```java
