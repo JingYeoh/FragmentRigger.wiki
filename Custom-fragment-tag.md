@@ -19,4 +19,4 @@ public String getFragmentTag(){
 }
 ```
 
-**Note,`Type one` priority over `Type two`.**
+**Note: `Type one` priority over `Type two`.**
