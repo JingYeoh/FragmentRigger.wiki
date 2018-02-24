@@ -2,14 +2,14 @@
 
 **请先确认AndroidStudio的`Instant Run`是否关闭!!!**
  
-### Error:Execution failed for task ':app:transformClassesWithAspectTransformForDebug'.org/aspectj/bridge/MessageHandler
+### 1、Error:Execution failed for task ':app:transformClassesWithAspectTransformForDebug'.org/aspectj/bridge/MessageHandler
 >在项目的`root gradle`中添加.
 
 ```gradle
 classpath 'org.aspectj:aspectjtools:1.8.13'
 ```
 
-### UnKnown error ** is not a puppet object
+### 2、UnKnown error ** is not a puppet object
 **请先确认该类是否添加了@Puppet注解,或者`Instant Run`是否关闭,未添加请先查看使用的Wiki.**  
 如果确认已经添加`@Puppet`注解,并关闭了`Instant Run`,这是`AspectJ`插件未起作用,**一般是项目使用了`java8`导致的.**
 
@@ -36,4 +36,14 @@ android{
        enabled false
    }
 }
+```
+
+
+### 3、Error:Execution failed for task ':app:transformClassesWithRetrolambdaForDebug'.
+>Missing javaCompileTask for variant
+
+这是由`gradle`版本和`retrolambd`版本不兼容引起的，请升级`retrolambd`版本
+
+```gradle
+classpath 'me.tatarka:gradle-retrolambda:3.7.0'
 ```
