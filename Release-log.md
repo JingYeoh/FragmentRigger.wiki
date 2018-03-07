@@ -1,3 +1,5 @@
+### V1.2.1 [2018/3/6]
+* Fix `startFragmentForResult` issure.
 ### V1.2.0 [2018/2/1]
 * Fix bug that `Fragment` will be `hidden` when `showFragment` method is called twice with same fragment or tag.
 * Extent `showFagment` method, add `showRepeatAnim` parameter.
