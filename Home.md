@@ -15,7 +15,7 @@ Using `FragmentRigger` guide.
 buildscript {
     dependencies {
         ...
-        classpath 'com.hujiang.aspectjx:gradle-android-plugin-aspectjx:1.1.1'
+        classpath 'com.hujiang.aspectjx:gradle-android-plugin-aspectjx:2.0.1'
         classpath 'org.aspectj:aspectjtools:1.8.13'
     }
 }
