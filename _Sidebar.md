@@ -13,7 +13,7 @@
 ### Information
 * [Errors in gradle](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Errors-in-gradle)
 * [ProGuard](https://github.com/JustKiddingBaby/FragmentRigger/wiki/ProGuard)
-* [Release Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
+* [Change Log](https://github.com/JustKiddingBaby/FragmentRigger/wiki/Release-log)
 
 ## 中文版Wiki
 ### 开始
