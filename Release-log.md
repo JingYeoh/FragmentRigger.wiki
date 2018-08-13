@@ -1,3 +1,5 @@
+### V1.4.1 [2018/8/13]
+* Bugfix: fix LeakMemory leaked by `SwipeActivityManager`.
 ### V1.4.0 [2018/8/5]
 * Feature done: add swipe back to exit `Activity/Fragment`.
 ### V1.3.0 [2018/4/23]
