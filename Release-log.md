@@ -1,3 +1,5 @@
+### V1.4.2 [2018/8/15]
+* Bugfix: fix issue #44
 ### V1.4.1 [2018/8/13]
 * Bugfix: fix LeakMemory leaked by `SwipeActivityManager`.
 ### V1.4.0 [2018/8/5]
