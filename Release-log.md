@@ -1,5 +1,7 @@
+### V1.4.3 [2018/8/16]
+* Bugfix: [issue#43](https://github.com/JustKiddingBaby/FragmentRigger/issues/44)
 ### V1.4.2 [2018/8/15]
-* Bugfix: fix [issue#44](https://github.com/JustKiddingBaby/FragmentRigger/issues/44)
+* Bugfix: [issue#44](https://github.com/JustKiddingBaby/FragmentRigger/issues/44)
 ### V1.4.1 [2018/8/13]
 * Bugfix: fix LeakMemory leaked by `SwipeActivityManager`.
 ### V1.4.0 [2018/8/5]
