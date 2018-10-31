@@ -38,7 +38,7 @@ android{
 |-------|--------------|
 |**FragmentRigger**|![](https://api.bintray.com/packages/jkb/maven/fragment-rigger/images/download.svg)|
 ```gradle
-compile 'com.justkiddingbaby:fragment-rigger:lastest version'
+'com.justkiddingbaby:fragment-rigger:lastest version'
 ```
 **Don't forget turn off `Instant Run`**
 
