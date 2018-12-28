@@ -15,7 +15,7 @@ Using `FragmentRigger` guide.
 buildscript {
     dependencies {
         ...
-        classpath 'com.hujiang.aspectjx:gradle-android-plugin-aspectjx:2.0.1'
+        classpath "com.hujiang.aspectjx:gradle-android-plugin-aspectjx:2.0.4"
         classpath 'org.aspectj:aspectjtools:1.8.13'
     }
 }
@@ -37,6 +37,7 @@ android{
 |library|latest version|
 |-------|--------------|
 |**FragmentRigger**|![](https://api.bintray.com/packages/jkb/maven/fragment-rigger/images/download.svg)|
+
 ```gradle
 'com.justkiddingbaby:fragment-rigger:lastest version'
 ```
